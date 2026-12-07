@@ -1,0 +1,6 @@
+import fs from 'node:fs';import path from 'node:path';
+const root=path.resolve(new URL('../..',import.meta.url).pathname);const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));const q=read('composition/qualification.json');const w=read('assets/world/world-import-contract.json');const m=read('game.nexus');const failures=[];
+for(const flag of ['engineExecuted','providersQualified','surveyQualified','allTrailsQualified','sceneExportsQualified','browserPlaythroughVerified','diegeticWorkshopVerified','vrClaimQualified','rightsCleared'])if(q[flag]!==true)failures.push(flag);
+if(q.status!=='QUALIFIED')failures.push('qualification status');if(w.runtime_eligible!==true)failures.push('measured world not eligible');if(!fs.existsSync(path.join(root,'package-lock.json')))failures.push('dependency lockfile missing');if(!/^sha256:[0-9a-f]{64}$/.test(process.env.NEXUS_APPROVED_PLAN_ID??''))failures.push('reviewed build plan missing');
+for(const s of m.scenes){try{const d=read(s);if(d.runtimeEligible!==true)failures.push(`${s}: unqualified`)}catch{failures.push(`${s}: missing`)}}
+if(failures.length){console.error('PUBLICATION BLOCKED:\n'+failures.map(f=>' - '+f).join('\n'));process.exitCode=1;}else console.log('Recorded release prerequisites present; exact build and artifact verification still required.');

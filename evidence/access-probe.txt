@@ -1,0 +1,4 @@
+github.com gaierror(-3, 'Temporary failure in name resolution')
+registry.npmjs.org gaierror(-3, 'Temporary failure in name resolution')
+nhgeodata.unh.edu gaierror(-3, 'Temporary failure in name resolution')
+services8.arcgis.com gaierror(-3, 'Temporary failure in name resolution')

@@ -1,0 +1,7 @@
+{
+  "schema": "monadnock.foundation-scene/1",
+  "id": "trail-map",
+  "title": "Trail map",
+  "description": "Planned survey extraction grid; no measured trail geometry.",
+  "runtimeEligible": false
+}

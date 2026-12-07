@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: manifest and three distinct scene files
+ok 1 - manifest and three distinct scene files
+  ---
+  duration_ms: 1.310109
+  type: 'test'
+  ...
+# Subtest: actual planned grid count and bounded neighborhoods
+ok 2 - actual planned grid count and bounded neighborhoods
+  ---
+  duration_ms: 0.35287
+  type: 'test'
+  ...
+# Subtest: neighborhood delta on crossing a cell
+ok 3 - neighborhood delta on crossing a cell
+  ---
+  duration_ms: 1.17769
+  type: 'test'
+  ...
+# Subtest: scene transition and invalid scene rejected
+ok 4 - scene transition and invalid scene rejected
+  ---
+  duration_ms: 0.556967
+  type: 'test'
+  ...
+# Subtest: late scene response cannot override newest request
+ok 5 - late scene response cannot override newest request
+  ---
+  duration_ms: 0.235193
+  type: 'test'
+  ...
+# Subtest: persistent upgrade survives run reset and reload
+ok 6 - persistent upgrade survives run reset and reload
+  ---
+  duration_ms: 0.224718
+  type: 'test'
+  ...
+# Subtest: malformed saves rejected without overwriting
+ok 7 - malformed saves rejected without overwriting
+  ---
+  duration_ms: 0.130877
+  type: 'test'
+  ...
+# Subtest: actual race launch blocked if either dependency missing
+ok 8 - actual race launch blocked if either dependency missing
+  ---
+  duration_ms: 0.226871
+  type: 'test'
+  ...
+# Subtest: triangle interpolation follows exact mesh diagonal
+ok 9 - triangle interpolation follows exact mesh diagonal
+  ---
+  duration_ms: 1.169327
+  type: 'test'
+  ...
+# Subtest: little-endian elevation payload rejects wrong length and NaN
+ok 10 - little-endian elevation payload rejects wrong length and NaN
+  ---
+  duration_ms: 0.368143
+  type: 'test'
+  ...
+# Subtest: streamer releases old cells only after new cells loaded
+ok 11 - streamer releases old cells only after new cells loaded
+  ---
+  duration_ms: 0.939181
+  type: 'test'
+  ...
+# Subtest: failed cell load retains active terrain
+ok 12 - failed cell load retains active terrain
+  ---
+  duration_ms: 0.262735
+  type: 'test'
+  ...
+# Subtest: route chainage and lateral distance
+ok 13 - route chainage and lateral distance
+  ---
+  duration_ms: 0.264007
+  type: 'test'
+  ...
+# Subtest: gravity causes downhill acceleration
+ok 14 - gravity causes downhill acceleration
+  ---
+  duration_ms: 1.530681
+  type: 'test'
+  ...
+# Subtest: intentional braking does not trigger game over
+ok 15 - intentional braking does not trigger game over
+  ---
+  duration_ms: 1.593715
+  type: 'test'
+  ...
+# Subtest: steering changes heading and replay is deterministic
+ok 16 - steering changes heading and replay is deterministic
+  ---
+  duration_ms: 0.965461
+  type: 'test'
+  ...
+# Subtest: missing terrain freezes rather than fabricating contact
+ok 17 - missing terrain freezes rather than fabricating contact
+  ---
+  duration_ms: 0.343145
+  type: 'test'
+  ...
+# Subtest: rock step at speed triggers crash
+ok 18 - rock step at speed triggers crash
+  ---
+  duration_ms: 0.395394
+  type: 'test'
+  ...
+# Subtest: equipment purchase changes physical parameter and cannot double-charge
+ok 19 - equipment purchase changes physical parameter and cannot double-charge
+  ---
+  duration_ms: 0.348334
+  type: 'test'
+  ...
+# Subtest: finite course finishes and awards once
+ok 20 - finite course finishes and awards once
+  ---
+  duration_ms: 2.263652
+  type: 'test'
+  ...
+# Subtest: crash resolution preserves equipment across retry and reload
+ok 21 - crash resolution preserves equipment across retry and reload
+  ---
+  duration_ms: 0.445068
+  type: 'test'
+  ...
+# Subtest: reject unfinished or invalid reward receipt
+ok 22 - reject unfinished or invalid reward receipt
+  ---
+  duration_ms: 0.135423
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 79.054676

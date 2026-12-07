@@ -1,0 +1,7 @@
+{
+  "schema": "monadnock.foundation-scene/1",
+  "id": "mountain",
+  "title": "Mountain",
+  "description": "Real terrain unavailable; race launch blocked.",
+  "runtimeEligible": false
+}

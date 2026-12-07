@@ -1,0 +1,29 @@
+{
+  "name": "the-monadnock-ridge",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8765 --bind 127.0.0.1",
+    "release:check": "node tools/validation/release-gate.mjs",
+    "engine:probe": "node src/engine-probe.mjs"
+  },
+  "nexusengineBuild": {
+    "include": [
+      "index.html",
+      "src",
+      "game.nexus",
+      "scenes",
+      "assets",
+      "composition"
+    ],
+    "entries": {
+      "web-static": "src/main.js"
+    }
+  },
+  "dependencies": {
+    "nexusengine": "git+https://github.com/LuminaryLabs-Dev/NexusEngine.git#e964a4dc6921053acd465468f47fdce00b6110de",
+    "three": "0.186.1"
+  }
+}

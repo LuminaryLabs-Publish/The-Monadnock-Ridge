@@ -1,0 +1,36 @@
+{
+  "status": "planned grid; no elevation observations",
+  "source_aoi_wgs84": [
+    -72.16,
+    42.82,
+    -72.045,
+    42.9
+  ],
+  "projected_aoi_bounds_m": [
+    241672.8830844204,
+    4745324.557157674,
+    251396.20564918182,
+    4754555.601655391
+  ],
+  "grid_bounds_m": [
+    241664,
+    4745216,
+    251648,
+    4754688
+  ],
+  "horizontal_epsg": 26919,
+  "vertical_epsg": 5703,
+  "vertical_units": "meters NAVD88",
+  "cell_size_m": 256,
+  "columns": 39,
+  "rows": 37,
+  "origin_easting_m": 241664,
+  "origin_northing_m": 4745216,
+  "origin_height_m": 0,
+  "local_axes": {
+    "x": "easting minus origin",
+    "y": "NAVD88 elevation",
+    "z": "negative (northing minus origin)"
+  },
+  "notes": "Proposed bounds include margin; actual trail completeness not verified. NAD83 UTM zone 19N; right-handed Y-up local frame. No guessed heights."
+}

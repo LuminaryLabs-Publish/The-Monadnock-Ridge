@@ -1,0 +1,1 @@
+PASS: single workflow, main trigger, dependent deployment job, one HTML file. Not an Actions execution.

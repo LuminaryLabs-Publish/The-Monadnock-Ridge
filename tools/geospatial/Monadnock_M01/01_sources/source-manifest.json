@@ -1,0 +1,123 @@
+[
+  {
+    "id": "dem",
+    "title": "NH LiDAR bare-earth DEM 2022",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer",
+    "kind": "raster",
+    "resolution": "0.76200152 m",
+    "crs": "EPSG:26919; vertical EPSG:5703",
+    "rights": "review NH terms",
+    "notes": "F32; NAVD88 meters; max image height 4100, width 15000; NoData -3.4028234663852886e38",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "lidar",
+    "title": "USGS/FEMA Connecticut River watershed 2015\u20132016",
+    "url": "https://www.fisheries.noaa.gov/inport/item/71770",
+    "kind": "point cloud",
+    "resolution": "0.7 m nominal pulse spacing",
+    "crs": "NOAA EPT EPSG:3857; NAVD88",
+    "rights": "USGS 3DEP public domain; collection use limitations",
+    "notes": "Regional extent contains proposed AOI; actual project/tile intersection not proven; NOAA custom download ID 10025",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "dsm",
+    "title": "NH digital surface model",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer",
+    "kind": "raster",
+    "resolution": "2 m",
+    "crs": "inspect returned GeoTIFF",
+    "rights": "review NH terms",
+    "notes": "First return surface; collection seams and leaf-off anomalies",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "canopy",
+    "title": "NH normalized DSM / canopy height",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer",
+    "kind": "raster",
+    "resolution": "2 m",
+    "crs": "inspect returned GeoTIFF",
+    "rights": "review NH terms",
+    "notes": "Estimated surface height; not individual tree identity",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "rgb",
+    "title": "NH 2021\u20132022 six-inch RGB imagery",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer",
+    "kind": "raster",
+    "resolution": "0.5 US survey foot (~0.1524 m)",
+    "crs": "EPSG:3445",
+    "rights": "review NH terms",
+    "notes": "4-band U8; requested derivative 1m for reconnaissance",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "cir",
+    "title": "NH 2021\u20132022 six-inch CIR imagery",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer",
+    "kind": "raster",
+    "resolution": "0.5 US survey foot (~0.1524 m)",
+    "crs": "EPSG:3445",
+    "rights": "review NH terms",
+    "notes": "4-band U8; vegetation classification reference",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "slope",
+    "title": "NH LiDAR slope degrees",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer",
+    "kind": "raster",
+    "resolution": "5 m",
+    "crs": "EPSG:6525",
+    "rights": "review NH terms",
+    "notes": "2020; derive higher-resolution slope from acquired DEM for game",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "trails",
+    "title": "NH Recreational Trails layer 1",
+    "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/ArcGIS/rest/services/NH_Recreational_Trails/FeatureServer/1",
+    "kind": "polyline",
+    "resolution": "variable positional accuracy",
+    "crs": "EPSG:3857; no Z",
+    "rights": "review NH terms",
+    "notes": "Service description Aug 2026; layer copyright text Oct 2019; reconcile revisions; max 1000 records per query",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "trailheads",
+    "title": "NH Recreational Trails layer 0",
+    "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/ArcGIS/rest/services/NH_Recreational_Trails/FeatureServer/0",
+    "kind": "point",
+    "resolution": "variable",
+    "crs": "EPSG:3857",
+    "rights": "review NH terms",
+    "notes": "Trailhead and parking locations; layer data not queried successfully",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "parkmap",
+    "title": "Monadnock State Park Hiking Map, April 2015",
+    "url": "https://www.nhstateparks.org/getmedia/a87b83ad-2590-46a2-b1fb-5c9cfc07c3a8/Monadnock-State-Park_Hiking-Map.aspx",
+    "kind": "PDF map",
+    "resolution": "100 ft contour interval",
+    "crs": "not georeferenced here",
+    "rights": "reference only; review rights",
+    "notes": "Visually inspected online; original PDF download failed",
+    "local_payload": "NOT_ACQUIRED"
+  },
+  {
+    "id": "usgs",
+    "title": "USGS 3DEP lidar data collection",
+    "url": "https://data.usgs.gov/datacatalog/data/USGS%3Ab7e353d2-325f-4fc6-8d95-01254705638a",
+    "kind": "catalog",
+    "resolution": "variable",
+    "crs": "collection-specific",
+    "rights": "public domain",
+    "notes": "Fallback National Map Downloader / LidarExplorer",
+    "local_payload": "NOT_ACQUIRED"
+  }
+]

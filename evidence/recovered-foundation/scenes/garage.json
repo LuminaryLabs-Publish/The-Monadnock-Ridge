@@ -1,0 +1,7 @@
+{
+  "schema": "monadnock.foundation-scene/1",
+  "id": "garage",
+  "title": "Garage",
+  "description": "Development-only equipment persistence fixture.",
+  "runtimeEligible": false
+}

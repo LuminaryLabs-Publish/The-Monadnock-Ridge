@@ -1,0 +1,7 @@
+{
+  "schema": "monadnock.foundation-scene/1",
+  "id": "results",
+  "title": "Results",
+  "description": "Development-only run state isolation fixture.",
+  "runtimeEligible": false
+}

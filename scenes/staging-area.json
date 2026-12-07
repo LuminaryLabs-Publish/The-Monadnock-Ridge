@@ -1,0 +1,8 @@
+{
+  "schema": "monadnock.foundation-scene/1",
+  "id": "staging-area",
+  "title": "Trail Staging",
+  "kind": "web-three-scene",
+  "runtimeEligible": false,
+  "status": "PROVISIONAL_PRODUCT_SCENE_NOT_CONFIGURED_SCENE_EXPORT"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "trails",
+    "layer": "https://services8.arcgis.com/hg1B9Egwk1I5p300/ArcGIS/rest/services/NH_Recreational_Trails/FeatureServer/1",
+    "id_query": {
+      "where": "1=1",
+      "geometry": "-72.16,42.82,-72.045,42.9",
+      "geometryType": "esriGeometryEnvelope",
+      "inSR": 4326,
+      "spatialRel": "esriSpatialRelIntersects",
+      "returnIdsOnly": "true",
+      "f": "json"
+    },
+    "output_crs": 4326,
+    "path": "raw/trails/trails.geojson",
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "trailheads",
+    "layer": "https://services8.arcgis.com/hg1B9Egwk1I5p300/ArcGIS/rest/services/NH_Recreational_Trails/FeatureServer/0",
+    "id_query": {
+      "where": "1=1",
+      "geometry": "-72.16,42.82,-72.045,42.9",
+      "geometryType": "esriGeometryEnvelope",
+      "inSR": 4326,
+      "spatialRel": "esriSpatialRelIntersects",
+      "returnIdsOnly": "true",
+      "f": "json"
+    },
+    "output_crs": 4326,
+    "path": "raw/trailheads/trailheads.geojson",
+    "status": "PLANNED_UNEXECUTED"
+  }
+]

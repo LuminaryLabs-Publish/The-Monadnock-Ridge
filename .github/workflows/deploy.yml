@@ -1,0 +1,63 @@
+name: Build and deploy The Monadnock Ridge
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      NEXUS_APPROVED_PLAN_ID: ${{ vars.NEXUS_APPROVED_PLAN_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Reject unqualified release
+        run: node tools/validation/release-gate.mjs
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Test product and engine
+        run: |
+          npm test
+          npm run engine:probe
+      - name: Build approved NexusEngine plan
+        shell: bash
+        run: |
+          set -euo pipefail
+          BIN=./node_modules/.bin/nexusengine
+          "$BIN" inspect .
+          "$BIN" plan . --target web-static --json > "$RUNNER_TEMP/plan.json"
+          APPROVED="$NEXUS_APPROVED_PLAN_ID"
+          ACTUAL=$(node -p 'JSON.parse(require("fs").readFileSync(process.env.RUNNER_TEMP+"/plan.json","utf8")).id')
+          test "$ACTUAL" = "$APPROVED"
+          "$BIN" build . --target web-static --approve-plan "$APPROVED" --out "$RUNNER_TEMP/nexus-artifacts" --json
+          mapfile -t RECEIPTS < <(find "$RUNNER_TEMP/nexus-artifacts" -type f -name nexusengine-build-diagnostics.json)
+          test "${#RECEIPTS[@]}" -eq 1
+          ARTIFACT=$(dirname "${RECEIPTS[0]}")
+          test -f "$ARTIFACT/index.html"
+          test -f "$ARTIFACT/game.nexus"
+          test "$(find "$ARTIFACT" -name '*.html' -type f | wc -l)" -eq 1
+          mkdir -p "$RUNNER_TEMP/pages"
+          cp -a "$ARTIFACT/." "$RUNNER_TEMP/pages/"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy qualified artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

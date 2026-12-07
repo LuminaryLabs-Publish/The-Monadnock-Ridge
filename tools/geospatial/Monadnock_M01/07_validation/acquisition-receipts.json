@@ -1,0 +1,14 @@
+[
+  {
+    "id": "trails",
+    "path": "raw/trails/trails.geojson",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='services8.arcgis.com', port=443): Max retries exceeded with url: /hg1B9Egwk1I5p300/ArcGIS/rest/services/NH_Recreational_Trails/FeatureServer/1/query?where=1%3D1&geometry=-72.16%2C42.82%2C-72.045%2C42.9&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnIdsOnly=true&f=json (Caused by NameResolutionError(\"HTTPSConnection(host='services8.arcgis.com', port=443): Failed to resolve 'services8.arcgis.com' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "id": "dem-000-000",
+    "path": "raw/dem/000-000.tif",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='nhgeodata.unh.edu', port=443): Max retries exceeded with url: /image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=241660%2C4745212%2C243716%2C4747268&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image (Caused by NameResolutionError(\"HTTPSConnection(host='nhgeodata.unh.edu', port=443): Failed to resolve 'nhgeodata.unh.edu' ([Errno -3] Temporary failure in name resolution)\"))"
+  }
+]

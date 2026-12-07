@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "monadnock-ridge",
+  "title": "The Monadnock Ridge",
+  "version": "0.0.1",
+  "scenes": [
+    "scenes/workshop.json",
+    "scenes/staging-area.json",
+    "scenes/monadnock.json"
+  ],
+  "startScene": "scenes/workshop.json",
+  "assets": [
+    "assets/world/cell-index.json",
+    "assets/world/georeference.json"
+  ],
+  "inputActions": [
+    "steer-left",
+    "steer-right",
+    "pedal",
+    "brake",
+    "interact",
+    "pause",
+    "restart"
+  ],
+  "saveNamespace": "monadnock-ridge-v2",
+  "requiredCapabilities": [
+    "configured-scene"
+  ]
+}

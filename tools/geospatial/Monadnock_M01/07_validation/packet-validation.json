@@ -1,0 +1,25 @@
+{
+  "status": "PASS_PLANNING_PACKET_ONLY",
+  "checks": {
+    "1443_unique_cells": true,
+    "all_cell_dimensions_256m": true,
+    "150_unique_raster_requests": true,
+    "raster_request_sizes_within_dem_service_limits": true,
+    "two_vector_requests": true,
+    "sources_all_marked_not_acquired": true,
+    "no_raw_payloads": true,
+    "fixture_pass": true,
+    "no_runtime_eligible_reference_trails": true
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "packages": {
+    "numpy": "2.3.5",
+    "rasterio": "1.5.0",
+    "pyproj": "3.7.2",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1",
+    "requests": "2.32.5"
+  },
+  "real_geography_status": "BLOCKED",
+  "runtime_status": "NOT_RUN"
+}

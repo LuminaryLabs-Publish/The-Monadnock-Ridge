@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "mode": "SYNTHETIC_TEST_ONLY",
+  "checks": {
+    "two_cells": true,
+    "no_failed_cells": true,
+    "shared_edge_matches": true,
+    "expected_grid_shape": true,
+    "glb_reimport_32_faces": true,
+    "positive_upward_normals": true,
+    "one_elevated_trail": true,
+    "fixture_not_game_evidence": true
+  },
+  "shared_edge_max_difference_m": 0.0,
+  "stdout": "cells generated 2 failed 0 trail segments/rejected (1, 0)\n",
+  "note": "Fixture files were temporary and are not included as geographic data. Real-source acquisition and processing not tested."
+}

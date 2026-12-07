@@ -1,0 +1,24 @@
+{
+  "target": {
+    "repo": "LuminaryLabs-Publish/The-Monadnock-Ridge",
+    "main": "315e02248592d57dcc259c2e64133e099f7b0eb6",
+    "status": "read-only during this execution; release gated"
+  },
+  "unity": {
+    "repo": "LuminaryLabs-Dev/PlayTime",
+    "ref": "8c49e1b2475d97cd3c4960c81e9e1da1a335aaae",
+    "scene": "PlayTime/Assets/Scenes/Bike_Slope.unity",
+    "content": "PlayTime/Assets/_DownHill",
+    "status": "behavior/reference only, rights not cleared"
+  },
+  "engine": {
+    "repo": "LuminaryLabs-Dev/NexusEngine",
+    "ref": "e964a4dc6921053acd465468f47fdce00b6110de",
+    "status": "source inspected, executable package unavailable"
+  },
+  "frameworkKits": {
+    "repo": "LuminaryLabs-Dev/LuminaryLabs",
+    "ref": "4cb98b9a185428a3f4591b26163705a2dba412c7",
+    "status": "partial tree inspected, no local kit runtime"
+  }
+}

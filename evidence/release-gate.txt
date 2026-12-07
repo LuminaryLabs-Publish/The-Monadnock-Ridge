@@ -1,0 +1,18 @@
+PUBLICATION BLOCKED:
+ - engineExecuted
+ - providersQualified
+ - surveyQualified
+ - allTrailsQualified
+ - sceneExportsQualified
+ - browserPlaythroughVerified
+ - diegeticWorkshopVerified
+ - vrClaimQualified
+ - rightsCleared
+ - qualification status
+ - measured world not eligible
+ - dependency lockfile missing
+ - reviewed build plan missing
+ - scenes/workshop.json: unqualified
+ - scenes/staging-area.json: unqualified
+ - scenes/monadnock.json: unqualified
+gate_exit=1

@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "dem-000-000",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=241660%2C4745212%2C243716%2C4747268&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/000-000.tif",
+    "bounds_utm_m": [
+      241660,
+      4745212,
+      243716,
+      4747268
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-008-000",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=243708%2C4745212%2C245764%2C4747268&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/008-000.tif",
+    "bounds_utm_m": [
+      243708,
+      4745212,
+      245764,
+      4747268
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-016-000",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=245756%2C4745212%2C247812%2C4747268&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/016-000.tif",
+    "bounds_utm_m": [
+      245756,
+      4745212,
+      247812,
+      4747268
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-024-000",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=247804%2C4745212%2C249860%2C4747268&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/024-000.tif",
+    "bounds_utm_m": [
+      247804,
+      4745212,
+      249860,
+      4747268
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-032-000",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=249852%2C4745212%2C251652%2C4747268&bboxSR=26919&imageSR=26919&size=2363%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/032-000.tif",
+    "bounds_utm_m": [
+      249852,
+      4745212,
+      251652,
+      4747268
+    ],
+    "width": 2363,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-000-008",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=241660%2C4747260%2C243716%2C4749316&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/000-008.tif",
+    "bounds_utm_m": [
+      241660,
+      4747260,
+      243716,
+      4749316
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-008-008",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=243708%2C4747260%2C245764%2C4749316&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/008-008.tif",
+    "bounds_utm_m": [
+      243708,
+      4747260,
+      245764,
+      4749316
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-016-008",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=245756%2C4747260%2C247812%2C4749316&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/016-008.tif",
+    "bounds_utm_m": [
+      245756,
+      4747260,
+      247812,
+      4749316
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-024-008",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=247804%2C4747260%2C249860%2C4749316&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/024-008.tif",
+    "bounds_utm_m": [
+      247804,
+      4747260,
+      249860,
+      4749316
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-032-008",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=249852%2C4747260%2C251652%2C4749316&bboxSR=26919&imageSR=26919&size=2363%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/032-008.tif",
+    "bounds_utm_m": [
+      249852,
+      4747260,
+      251652,
+      4749316
+    ],
+    "width": 2363,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-000-016",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=241660%2C4749308%2C243716%2C4751364&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/000-016.tif",
+    "bounds_utm_m": [
+      241660,
+      4749308,
+      243716,
+      4751364
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-008-016",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=243708%2C4749308%2C245764%2C4751364&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/008-016.tif",
+    "bounds_utm_m": [
+      243708,
+      4749308,
+      245764,
+      4751364
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-016-016",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=245756%2C4749308%2C247812%2C4751364&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/016-016.tif",
+    "bounds_utm_m": [
+      245756,
+      4749308,
+      247812,
+      4751364
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-024-016",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=247804%2C4749308%2C249860%2C4751364&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/024-016.tif",
+    "bounds_utm_m": [
+      247804,
+      4749308,
+      249860,
+      4751364
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-032-016",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=249852%2C4749308%2C251652%2C4751364&bboxSR=26919&imageSR=26919&size=2363%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/032-016.tif",
+    "bounds_utm_m": [
+      249852,
+      4749308,
+      251652,
+      4751364
+    ],
+    "width": 2363,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-000-024",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=241660%2C4751356%2C243716%2C4753412&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/000-024.tif",
+    "bounds_utm_m": [
+      241660,
+      4751356,
+      243716,
+      4753412
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-008-024",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=243708%2C4751356%2C245764%2C4753412&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/008-024.tif",
+    "bounds_utm_m": [
+      243708,
+      4751356,
+      245764,
+      4753412
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-016-024",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=245756%2C4751356%2C247812%2C4753412&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/016-024.tif",
+    "bounds_utm_m": [
+      245756,
+      4751356,
+      247812,
+      4753412
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-024-024",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=247804%2C4751356%2C249860%2C4753412&bboxSR=26919&imageSR=26919&size=2699%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/024-024.tif",
+    "bounds_utm_m": [
+      247804,
+      4751356,
+      249860,
+      4753412
+    ],
+    "width": 2699,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-032-024",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=249852%2C4751356%2C251652%2C4753412&bboxSR=26919&imageSR=26919&size=2363%2C2699&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/032-024.tif",
+    "bounds_utm_m": [
+      249852,
+      4751356,
+      251652,
+      4753412
+    ],
+    "width": 2363,
+    "height": 2699,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-000-032",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=241660%2C4753404%2C243716%2C4754692&bboxSR=26919&imageSR=26919&size=2699%2C1691&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/000-032.tif",
+    "bounds_utm_m": [
+      241660,
+      4753404,
+      243716,
+      4754692
+    ],
+    "width": 2699,
+    "height": 1691,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-008-032",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=243708%2C4753404%2C245764%2C4754692&bboxSR=26919&imageSR=26919&size=2699%2C1691&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/008-032.tif",
+    "bounds_utm_m": [
+      243708,
+      4753404,
+      245764,
+      4754692
+    ],
+    "width": 2699,
+    "height": 1691,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-016-032",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=245756%2C4753404%2C247812%2C4754692&bboxSR=26919&imageSR=26919&size=2699%2C1691&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/016-032.tif",
+    "bounds_utm_m": [
+      245756,
+      4753404,
+      247812,
+      4754692
+    ],
+    "width": 2699,
+    "height": 1691,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-024-032",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=247804%2C4753404%2C249860%2C4754692&bboxSR=26919&imageSR=26919&size=2699%2C1691&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/024-032.tif",
+    "bounds_utm_m": [
+      247804,
+      4753404,
+      249860,
+      4754692
+    ],
+    "width": 2699,
+    "height": 1691,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dem-032-032",
+    "dataset": "dem",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Bare_Earth_DEM_NH_2022/ImageServer/exportImage?bbox=249852%2C4753404%2C251652%2C4754692&bboxSR=26919&imageSR=26919&size=2363%2C1691&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dem/032-032.tif",
+    "bounds_utm_m": [
+      249852,
+      4753404,
+      251652,
+      4754692
+    ],
+    "width": 2363,
+    "height": 1691,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-000-000",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=241660%2C4745212%2C243716%2C4747268&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/000-000.tif",
+    "bounds_utm_m": [
+      241660,
+      4745212,
+      243716,
+      4747268
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-008-000",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=243708%2C4745212%2C245764%2C4747268&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/008-000.tif",
+    "bounds_utm_m": [
+      243708,
+      4745212,
+      245764,
+      4747268
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-016-000",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=245756%2C4745212%2C247812%2C4747268&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/016-000.tif",
+    "bounds_utm_m": [
+      245756,
+      4745212,
+      247812,
+      4747268
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-024-000",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=247804%2C4745212%2C249860%2C4747268&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/024-000.tif",
+    "bounds_utm_m": [
+      247804,
+      4745212,
+      249860,
+      4747268
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-032-000",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=249852%2C4745212%2C251652%2C4747268&bboxSR=26919&imageSR=26919&size=900%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/032-000.tif",
+    "bounds_utm_m": [
+      249852,
+      4745212,
+      251652,
+      4747268
+    ],
+    "width": 900,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-000-008",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=241660%2C4747260%2C243716%2C4749316&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/000-008.tif",
+    "bounds_utm_m": [
+      241660,
+      4747260,
+      243716,
+      4749316
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-008-008",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=243708%2C4747260%2C245764%2C4749316&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/008-008.tif",
+    "bounds_utm_m": [
+      243708,
+      4747260,
+      245764,
+      4749316
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-016-008",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=245756%2C4747260%2C247812%2C4749316&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/016-008.tif",
+    "bounds_utm_m": [
+      245756,
+      4747260,
+      247812,
+      4749316
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-024-008",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=247804%2C4747260%2C249860%2C4749316&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/024-008.tif",
+    "bounds_utm_m": [
+      247804,
+      4747260,
+      249860,
+      4749316
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-032-008",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=249852%2C4747260%2C251652%2C4749316&bboxSR=26919&imageSR=26919&size=900%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/032-008.tif",
+    "bounds_utm_m": [
+      249852,
+      4747260,
+      251652,
+      4749316
+    ],
+    "width": 900,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-000-016",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=241660%2C4749308%2C243716%2C4751364&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/000-016.tif",
+    "bounds_utm_m": [
+      241660,
+      4749308,
+      243716,
+      4751364
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-008-016",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=243708%2C4749308%2C245764%2C4751364&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/008-016.tif",
+    "bounds_utm_m": [
+      243708,
+      4749308,
+      245764,
+      4751364
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-016-016",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=245756%2C4749308%2C247812%2C4751364&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/016-016.tif",
+    "bounds_utm_m": [
+      245756,
+      4749308,
+      247812,
+      4751364
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-024-016",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=247804%2C4749308%2C249860%2C4751364&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/024-016.tif",
+    "bounds_utm_m": [
+      247804,
+      4749308,
+      249860,
+      4751364
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-032-016",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=249852%2C4749308%2C251652%2C4751364&bboxSR=26919&imageSR=26919&size=900%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/032-016.tif",
+    "bounds_utm_m": [
+      249852,
+      4749308,
+      251652,
+      4751364
+    ],
+    "width": 900,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-000-024",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=241660%2C4751356%2C243716%2C4753412&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/000-024.tif",
+    "bounds_utm_m": [
+      241660,
+      4751356,
+      243716,
+      4753412
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-008-024",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=243708%2C4751356%2C245764%2C4753412&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/008-024.tif",
+    "bounds_utm_m": [
+      243708,
+      4751356,
+      245764,
+      4753412
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-016-024",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=245756%2C4751356%2C247812%2C4753412&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/016-024.tif",
+    "bounds_utm_m": [
+      245756,
+      4751356,
+      247812,
+      4753412
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-024-024",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=247804%2C4751356%2C249860%2C4753412&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/024-024.tif",
+    "bounds_utm_m": [
+      247804,
+      4751356,
+      249860,
+      4753412
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-032-024",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=249852%2C4751356%2C251652%2C4753412&bboxSR=26919&imageSR=26919&size=900%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/032-024.tif",
+    "bounds_utm_m": [
+      249852,
+      4751356,
+      251652,
+      4753412
+    ],
+    "width": 900,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-000-032",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=241660%2C4753404%2C243716%2C4754692&bboxSR=26919&imageSR=26919&size=1028%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/000-032.tif",
+    "bounds_utm_m": [
+      241660,
+      4753404,
+      243716,
+      4754692
+    ],
+    "width": 1028,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-008-032",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=243708%2C4753404%2C245764%2C4754692&bboxSR=26919&imageSR=26919&size=1028%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/008-032.tif",
+    "bounds_utm_m": [
+      243708,
+      4753404,
+      245764,
+      4754692
+    ],
+    "width": 1028,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-016-032",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=245756%2C4753404%2C247812%2C4754692&bboxSR=26919&imageSR=26919&size=1028%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/016-032.tif",
+    "bounds_utm_m": [
+      245756,
+      4753404,
+      247812,
+      4754692
+    ],
+    "width": 1028,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-024-032",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=247804%2C4753404%2C249860%2C4754692&bboxSR=26919&imageSR=26919&size=1028%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/024-032.tif",
+    "bounds_utm_m": [
+      247804,
+      4753404,
+      249860,
+      4754692
+    ],
+    "width": 1028,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "dsm-032-032",
+    "dataset": "dsm",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/DSM_NH/ImageServer/exportImage?bbox=249852%2C4753404%2C251652%2C4754692&bboxSR=26919&imageSR=26919&size=900%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/dsm/032-032.tif",
+    "bounds_utm_m": [
+      249852,
+      4753404,
+      251652,
+      4754692
+    ],
+    "width": 900,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-000-000",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=241660%2C4745212%2C243716%2C4747268&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/000-000.tif",
+    "bounds_utm_m": [
+      241660,
+      4745212,
+      243716,
+      4747268
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-008-000",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=243708%2C4745212%2C245764%2C4747268&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/008-000.tif",
+    "bounds_utm_m": [
+      243708,
+      4745212,
+      245764,
+      4747268
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-016-000",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=245756%2C4745212%2C247812%2C4747268&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/016-000.tif",
+    "bounds_utm_m": [
+      245756,
+      4745212,
+      247812,
+      4747268
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-024-000",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=247804%2C4745212%2C249860%2C4747268&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/024-000.tif",
+    "bounds_utm_m": [
+      247804,
+      4745212,
+      249860,
+      4747268
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-032-000",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=249852%2C4745212%2C251652%2C4747268&bboxSR=26919&imageSR=26919&size=900%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/032-000.tif",
+    "bounds_utm_m": [
+      249852,
+      4745212,
+      251652,
+      4747268
+    ],
+    "width": 900,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-000-008",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=241660%2C4747260%2C243716%2C4749316&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/000-008.tif",
+    "bounds_utm_m": [
+      241660,
+      4747260,
+      243716,
+      4749316
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-008-008",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=243708%2C4747260%2C245764%2C4749316&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/008-008.tif",
+    "bounds_utm_m": [
+      243708,
+      4747260,
+      245764,
+      4749316
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-016-008",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=245756%2C4747260%2C247812%2C4749316&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/016-008.tif",
+    "bounds_utm_m": [
+      245756,
+      4747260,
+      247812,
+      4749316
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-024-008",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=247804%2C4747260%2C249860%2C4749316&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/024-008.tif",
+    "bounds_utm_m": [
+      247804,
+      4747260,
+      249860,
+      4749316
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-032-008",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=249852%2C4747260%2C251652%2C4749316&bboxSR=26919&imageSR=26919&size=900%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/032-008.tif",
+    "bounds_utm_m": [
+      249852,
+      4747260,
+      251652,
+      4749316
+    ],
+    "width": 900,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-000-016",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=241660%2C4749308%2C243716%2C4751364&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/000-016.tif",
+    "bounds_utm_m": [
+      241660,
+      4749308,
+      243716,
+      4751364
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-008-016",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=243708%2C4749308%2C245764%2C4751364&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/008-016.tif",
+    "bounds_utm_m": [
+      243708,
+      4749308,
+      245764,
+      4751364
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-016-016",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=245756%2C4749308%2C247812%2C4751364&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/016-016.tif",
+    "bounds_utm_m": [
+      245756,
+      4749308,
+      247812,
+      4751364
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-024-016",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=247804%2C4749308%2C249860%2C4751364&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/024-016.tif",
+    "bounds_utm_m": [
+      247804,
+      4749308,
+      249860,
+      4751364
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-032-016",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=249852%2C4749308%2C251652%2C4751364&bboxSR=26919&imageSR=26919&size=900%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/032-016.tif",
+    "bounds_utm_m": [
+      249852,
+      4749308,
+      251652,
+      4751364
+    ],
+    "width": 900,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-000-024",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=241660%2C4751356%2C243716%2C4753412&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/000-024.tif",
+    "bounds_utm_m": [
+      241660,
+      4751356,
+      243716,
+      4753412
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-008-024",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=243708%2C4751356%2C245764%2C4753412&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/008-024.tif",
+    "bounds_utm_m": [
+      243708,
+      4751356,
+      245764,
+      4753412
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-016-024",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=245756%2C4751356%2C247812%2C4753412&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/016-024.tif",
+    "bounds_utm_m": [
+      245756,
+      4751356,
+      247812,
+      4753412
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-024-024",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=247804%2C4751356%2C249860%2C4753412&bboxSR=26919&imageSR=26919&size=1028%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/024-024.tif",
+    "bounds_utm_m": [
+      247804,
+      4751356,
+      249860,
+      4753412
+    ],
+    "width": 1028,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-032-024",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=249852%2C4751356%2C251652%2C4753412&bboxSR=26919&imageSR=26919&size=900%2C1028&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/032-024.tif",
+    "bounds_utm_m": [
+      249852,
+      4751356,
+      251652,
+      4753412
+    ],
+    "width": 900,
+    "height": 1028,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-000-032",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=241660%2C4753404%2C243716%2C4754692&bboxSR=26919&imageSR=26919&size=1028%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/000-032.tif",
+    "bounds_utm_m": [
+      241660,
+      4753404,
+      243716,
+      4754692
+    ],
+    "width": 1028,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-008-032",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=243708%2C4753404%2C245764%2C4754692&bboxSR=26919&imageSR=26919&size=1028%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/008-032.tif",
+    "bounds_utm_m": [
+      243708,
+      4753404,
+      245764,
+      4754692
+    ],
+    "width": 1028,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-016-032",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=245756%2C4753404%2C247812%2C4754692&bboxSR=26919&imageSR=26919&size=1028%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/016-032.tif",
+    "bounds_utm_m": [
+      245756,
+      4753404,
+      247812,
+      4754692
+    ],
+    "width": 1028,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-024-032",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=247804%2C4753404%2C249860%2C4754692&bboxSR=26919&imageSR=26919&size=1028%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/024-032.tif",
+    "bounds_utm_m": [
+      247804,
+      4753404,
+      249860,
+      4754692
+    ],
+    "width": 1028,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "canopy-032-032",
+    "dataset": "canopy",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/nDSM_NH/ImageServer/exportImage?bbox=249852%2C4753404%2C251652%2C4754692&bboxSR=26919&imageSR=26919&size=900%2C644&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/canopy/032-032.tif",
+    "bounds_utm_m": [
+      249852,
+      4753404,
+      251652,
+      4754692
+    ],
+    "width": 900,
+    "height": 644,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-000-000",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=241660%2C4745212%2C243716%2C4747268&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/000-000.tif",
+    "bounds_utm_m": [
+      241660,
+      4745212,
+      243716,
+      4747268
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-008-000",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=243708%2C4745212%2C245764%2C4747268&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/008-000.tif",
+    "bounds_utm_m": [
+      243708,
+      4745212,
+      245764,
+      4747268
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-016-000",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=245756%2C4745212%2C247812%2C4747268&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/016-000.tif",
+    "bounds_utm_m": [
+      245756,
+      4745212,
+      247812,
+      4747268
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-024-000",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=247804%2C4745212%2C249860%2C4747268&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/024-000.tif",
+    "bounds_utm_m": [
+      247804,
+      4745212,
+      249860,
+      4747268
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-032-000",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=249852%2C4745212%2C251652%2C4747268&bboxSR=26919&imageSR=26919&size=1800%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/032-000.tif",
+    "bounds_utm_m": [
+      249852,
+      4745212,
+      251652,
+      4747268
+    ],
+    "width": 1800,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-000-008",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=241660%2C4747260%2C243716%2C4749316&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/000-008.tif",
+    "bounds_utm_m": [
+      241660,
+      4747260,
+      243716,
+      4749316
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-008-008",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=243708%2C4747260%2C245764%2C4749316&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/008-008.tif",
+    "bounds_utm_m": [
+      243708,
+      4747260,
+      245764,
+      4749316
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-016-008",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=245756%2C4747260%2C247812%2C4749316&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/016-008.tif",
+    "bounds_utm_m": [
+      245756,
+      4747260,
+      247812,
+      4749316
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-024-008",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=247804%2C4747260%2C249860%2C4749316&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/024-008.tif",
+    "bounds_utm_m": [
+      247804,
+      4747260,
+      249860,
+      4749316
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-032-008",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=249852%2C4747260%2C251652%2C4749316&bboxSR=26919&imageSR=26919&size=1800%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/032-008.tif",
+    "bounds_utm_m": [
+      249852,
+      4747260,
+      251652,
+      4749316
+    ],
+    "width": 1800,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-000-016",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=241660%2C4749308%2C243716%2C4751364&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/000-016.tif",
+    "bounds_utm_m": [
+      241660,
+      4749308,
+      243716,
+      4751364
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-008-016",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=243708%2C4749308%2C245764%2C4751364&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/008-016.tif",
+    "bounds_utm_m": [
+      243708,
+      4749308,
+      245764,
+      4751364
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-016-016",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=245756%2C4749308%2C247812%2C4751364&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/016-016.tif",
+    "bounds_utm_m": [
+      245756,
+      4749308,
+      247812,
+      4751364
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-024-016",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=247804%2C4749308%2C249860%2C4751364&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/024-016.tif",
+    "bounds_utm_m": [
+      247804,
+      4749308,
+      249860,
+      4751364
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-032-016",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=249852%2C4749308%2C251652%2C4751364&bboxSR=26919&imageSR=26919&size=1800%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/032-016.tif",
+    "bounds_utm_m": [
+      249852,
+      4749308,
+      251652,
+      4751364
+    ],
+    "width": 1800,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-000-024",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=241660%2C4751356%2C243716%2C4753412&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/000-024.tif",
+    "bounds_utm_m": [
+      241660,
+      4751356,
+      243716,
+      4753412
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-008-024",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=243708%2C4751356%2C245764%2C4753412&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/008-024.tif",
+    "bounds_utm_m": [
+      243708,
+      4751356,
+      245764,
+      4753412
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-016-024",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=245756%2C4751356%2C247812%2C4753412&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/016-024.tif",
+    "bounds_utm_m": [
+      245756,
+      4751356,
+      247812,
+      4753412
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-024-024",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=247804%2C4751356%2C249860%2C4753412&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/024-024.tif",
+    "bounds_utm_m": [
+      247804,
+      4751356,
+      249860,
+      4753412
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-032-024",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=249852%2C4751356%2C251652%2C4753412&bboxSR=26919&imageSR=26919&size=1800%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/032-024.tif",
+    "bounds_utm_m": [
+      249852,
+      4751356,
+      251652,
+      4753412
+    ],
+    "width": 1800,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-000-032",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=241660%2C4753404%2C243716%2C4754692&bboxSR=26919&imageSR=26919&size=2056%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/000-032.tif",
+    "bounds_utm_m": [
+      241660,
+      4753404,
+      243716,
+      4754692
+    ],
+    "width": 2056,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-008-032",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=243708%2C4753404%2C245764%2C4754692&bboxSR=26919&imageSR=26919&size=2056%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/008-032.tif",
+    "bounds_utm_m": [
+      243708,
+      4753404,
+      245764,
+      4754692
+    ],
+    "width": 2056,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-016-032",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=245756%2C4753404%2C247812%2C4754692&bboxSR=26919&imageSR=26919&size=2056%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/016-032.tif",
+    "bounds_utm_m": [
+      245756,
+      4753404,
+      247812,
+      4754692
+    ],
+    "width": 2056,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-024-032",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=247804%2C4753404%2C249860%2C4754692&bboxSR=26919&imageSR=26919&size=2056%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/024-032.tif",
+    "bounds_utm_m": [
+      247804,
+      4753404,
+      249860,
+      4754692
+    ],
+    "width": 2056,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "rgb-032-032",
+    "dataset": "rgb",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_RGB/ImageServer/exportImage?bbox=249852%2C4753404%2C251652%2C4754692&bboxSR=26919&imageSR=26919&size=1800%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/rgb/032-032.tif",
+    "bounds_utm_m": [
+      249852,
+      4753404,
+      251652,
+      4754692
+    ],
+    "width": 1800,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-000-000",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=241660%2C4745212%2C243716%2C4747268&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/000-000.tif",
+    "bounds_utm_m": [
+      241660,
+      4745212,
+      243716,
+      4747268
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-008-000",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=243708%2C4745212%2C245764%2C4747268&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/008-000.tif",
+    "bounds_utm_m": [
+      243708,
+      4745212,
+      245764,
+      4747268
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-016-000",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=245756%2C4745212%2C247812%2C4747268&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/016-000.tif",
+    "bounds_utm_m": [
+      245756,
+      4745212,
+      247812,
+      4747268
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-024-000",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=247804%2C4745212%2C249860%2C4747268&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/024-000.tif",
+    "bounds_utm_m": [
+      247804,
+      4745212,
+      249860,
+      4747268
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-032-000",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=249852%2C4745212%2C251652%2C4747268&bboxSR=26919&imageSR=26919&size=1800%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/032-000.tif",
+    "bounds_utm_m": [
+      249852,
+      4745212,
+      251652,
+      4747268
+    ],
+    "width": 1800,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-000-008",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=241660%2C4747260%2C243716%2C4749316&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/000-008.tif",
+    "bounds_utm_m": [
+      241660,
+      4747260,
+      243716,
+      4749316
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-008-008",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=243708%2C4747260%2C245764%2C4749316&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/008-008.tif",
+    "bounds_utm_m": [
+      243708,
+      4747260,
+      245764,
+      4749316
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-016-008",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=245756%2C4747260%2C247812%2C4749316&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/016-008.tif",
+    "bounds_utm_m": [
+      245756,
+      4747260,
+      247812,
+      4749316
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-024-008",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=247804%2C4747260%2C249860%2C4749316&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/024-008.tif",
+    "bounds_utm_m": [
+      247804,
+      4747260,
+      249860,
+      4749316
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-032-008",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=249852%2C4747260%2C251652%2C4749316&bboxSR=26919&imageSR=26919&size=1800%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/032-008.tif",
+    "bounds_utm_m": [
+      249852,
+      4747260,
+      251652,
+      4749316
+    ],
+    "width": 1800,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-000-016",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=241660%2C4749308%2C243716%2C4751364&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/000-016.tif",
+    "bounds_utm_m": [
+      241660,
+      4749308,
+      243716,
+      4751364
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-008-016",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=243708%2C4749308%2C245764%2C4751364&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/008-016.tif",
+    "bounds_utm_m": [
+      243708,
+      4749308,
+      245764,
+      4751364
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-016-016",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=245756%2C4749308%2C247812%2C4751364&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/016-016.tif",
+    "bounds_utm_m": [
+      245756,
+      4749308,
+      247812,
+      4751364
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-024-016",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=247804%2C4749308%2C249860%2C4751364&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/024-016.tif",
+    "bounds_utm_m": [
+      247804,
+      4749308,
+      249860,
+      4751364
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-032-016",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=249852%2C4749308%2C251652%2C4751364&bboxSR=26919&imageSR=26919&size=1800%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/032-016.tif",
+    "bounds_utm_m": [
+      249852,
+      4749308,
+      251652,
+      4751364
+    ],
+    "width": 1800,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-000-024",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=241660%2C4751356%2C243716%2C4753412&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/000-024.tif",
+    "bounds_utm_m": [
+      241660,
+      4751356,
+      243716,
+      4753412
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-008-024",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=243708%2C4751356%2C245764%2C4753412&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/008-024.tif",
+    "bounds_utm_m": [
+      243708,
+      4751356,
+      245764,
+      4753412
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-016-024",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=245756%2C4751356%2C247812%2C4753412&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/016-024.tif",
+    "bounds_utm_m": [
+      245756,
+      4751356,
+      247812,
+      4753412
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-024-024",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=247804%2C4751356%2C249860%2C4753412&bboxSR=26919&imageSR=26919&size=2056%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/024-024.tif",
+    "bounds_utm_m": [
+      247804,
+      4751356,
+      249860,
+      4753412
+    ],
+    "width": 2056,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-032-024",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=249852%2C4751356%2C251652%2C4753412&bboxSR=26919&imageSR=26919&size=1800%2C2056&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/032-024.tif",
+    "bounds_utm_m": [
+      249852,
+      4751356,
+      251652,
+      4753412
+    ],
+    "width": 1800,
+    "height": 2056,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-000-032",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=241660%2C4753404%2C243716%2C4754692&bboxSR=26919&imageSR=26919&size=2056%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/000-032.tif",
+    "bounds_utm_m": [
+      241660,
+      4753404,
+      243716,
+      4754692
+    ],
+    "width": 2056,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-008-032",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=243708%2C4753404%2C245764%2C4754692&bboxSR=26919&imageSR=26919&size=2056%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/008-032.tif",
+    "bounds_utm_m": [
+      243708,
+      4753404,
+      245764,
+      4754692
+    ],
+    "width": 2056,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-016-032",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=245756%2C4753404%2C247812%2C4754692&bboxSR=26919&imageSR=26919&size=2056%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/016-032.tif",
+    "bounds_utm_m": [
+      245756,
+      4753404,
+      247812,
+      4754692
+    ],
+    "width": 2056,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-024-032",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=247804%2C4753404%2C249860%2C4754692&bboxSR=26919&imageSR=26919&size=2056%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/024-032.tif",
+    "bounds_utm_m": [
+      247804,
+      4753404,
+      249860,
+      4754692
+    ],
+    "width": 2056,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "cir-032-032",
+    "dataset": "cir",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/NH_2021_2022_6in_CIR/ImageServer/exportImage?bbox=249852%2C4753404%2C251652%2C4754692&bboxSR=26919&imageSR=26919&size=1800%2C1288&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&f=image",
+    "path": "raw/cir/032-032.tif",
+    "bounds_utm_m": [
+      249852,
+      4753404,
+      251652,
+      4754692
+    ],
+    "width": 1800,
+    "height": 1288,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-000-000",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=241660%2C4745212%2C243716%2C4747268&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/000-000.tif",
+    "bounds_utm_m": [
+      241660,
+      4745212,
+      243716,
+      4747268
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-008-000",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=243708%2C4745212%2C245764%2C4747268&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/008-000.tif",
+    "bounds_utm_m": [
+      243708,
+      4745212,
+      245764,
+      4747268
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-016-000",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=245756%2C4745212%2C247812%2C4747268&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/016-000.tif",
+    "bounds_utm_m": [
+      245756,
+      4745212,
+      247812,
+      4747268
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-024-000",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=247804%2C4745212%2C249860%2C4747268&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/024-000.tif",
+    "bounds_utm_m": [
+      247804,
+      4745212,
+      249860,
+      4747268
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-032-000",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=249852%2C4745212%2C251652%2C4747268&bboxSR=26919&imageSR=26919&size=360%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/032-000.tif",
+    "bounds_utm_m": [
+      249852,
+      4745212,
+      251652,
+      4747268
+    ],
+    "width": 360,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-000-008",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=241660%2C4747260%2C243716%2C4749316&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/000-008.tif",
+    "bounds_utm_m": [
+      241660,
+      4747260,
+      243716,
+      4749316
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-008-008",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=243708%2C4747260%2C245764%2C4749316&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/008-008.tif",
+    "bounds_utm_m": [
+      243708,
+      4747260,
+      245764,
+      4749316
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-016-008",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=245756%2C4747260%2C247812%2C4749316&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/016-008.tif",
+    "bounds_utm_m": [
+      245756,
+      4747260,
+      247812,
+      4749316
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-024-008",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=247804%2C4747260%2C249860%2C4749316&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/024-008.tif",
+    "bounds_utm_m": [
+      247804,
+      4747260,
+      249860,
+      4749316
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-032-008",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=249852%2C4747260%2C251652%2C4749316&bboxSR=26919&imageSR=26919&size=360%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/032-008.tif",
+    "bounds_utm_m": [
+      249852,
+      4747260,
+      251652,
+      4749316
+    ],
+    "width": 360,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-000-016",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=241660%2C4749308%2C243716%2C4751364&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/000-016.tif",
+    "bounds_utm_m": [
+      241660,
+      4749308,
+      243716,
+      4751364
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-008-016",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=243708%2C4749308%2C245764%2C4751364&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/008-016.tif",
+    "bounds_utm_m": [
+      243708,
+      4749308,
+      245764,
+      4751364
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-016-016",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=245756%2C4749308%2C247812%2C4751364&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/016-016.tif",
+    "bounds_utm_m": [
+      245756,
+      4749308,
+      247812,
+      4751364
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-024-016",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=247804%2C4749308%2C249860%2C4751364&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/024-016.tif",
+    "bounds_utm_m": [
+      247804,
+      4749308,
+      249860,
+      4751364
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-032-016",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=249852%2C4749308%2C251652%2C4751364&bboxSR=26919&imageSR=26919&size=360%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/032-016.tif",
+    "bounds_utm_m": [
+      249852,
+      4749308,
+      251652,
+      4751364
+    ],
+    "width": 360,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-000-024",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=241660%2C4751356%2C243716%2C4753412&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/000-024.tif",
+    "bounds_utm_m": [
+      241660,
+      4751356,
+      243716,
+      4753412
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-008-024",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=243708%2C4751356%2C245764%2C4753412&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/008-024.tif",
+    "bounds_utm_m": [
+      243708,
+      4751356,
+      245764,
+      4753412
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-016-024",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=245756%2C4751356%2C247812%2C4753412&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/016-024.tif",
+    "bounds_utm_m": [
+      245756,
+      4751356,
+      247812,
+      4753412
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-024-024",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=247804%2C4751356%2C249860%2C4753412&bboxSR=26919&imageSR=26919&size=412%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/024-024.tif",
+    "bounds_utm_m": [
+      247804,
+      4751356,
+      249860,
+      4753412
+    ],
+    "width": 412,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-032-024",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=249852%2C4751356%2C251652%2C4753412&bboxSR=26919&imageSR=26919&size=360%2C412&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/032-024.tif",
+    "bounds_utm_m": [
+      249852,
+      4751356,
+      251652,
+      4753412
+    ],
+    "width": 360,
+    "height": 412,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-000-032",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=241660%2C4753404%2C243716%2C4754692&bboxSR=26919&imageSR=26919&size=412%2C258&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/000-032.tif",
+    "bounds_utm_m": [
+      241660,
+      4753404,
+      243716,
+      4754692
+    ],
+    "width": 412,
+    "height": 258,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-008-032",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=243708%2C4753404%2C245764%2C4754692&bboxSR=26919&imageSR=26919&size=412%2C258&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/008-032.tif",
+    "bounds_utm_m": [
+      243708,
+      4753404,
+      245764,
+      4754692
+    ],
+    "width": 412,
+    "height": 258,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-016-032",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=245756%2C4753404%2C247812%2C4754692&bboxSR=26919&imageSR=26919&size=412%2C258&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/016-032.tif",
+    "bounds_utm_m": [
+      245756,
+      4753404,
+      247812,
+      4754692
+    ],
+    "width": 412,
+    "height": 258,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-024-032",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=247804%2C4753404%2C249860%2C4754692&bboxSR=26919&imageSR=26919&size=412%2C258&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/024-032.tif",
+    "bounds_utm_m": [
+      247804,
+      4753404,
+      249860,
+      4754692
+    ],
+    "width": 412,
+    "height": 258,
+    "status": "PLANNED_UNEXECUTED"
+  },
+  {
+    "id": "slope-032-032",
+    "dataset": "slope",
+    "url": "https://nhgeodata.unh.edu/image/rest/services/ImageServices/LiDAR_Derived_Slope_Degree_NH/ImageServer/exportImage?bbox=249852%2C4753404%2C251652%2C4754692&bboxSR=26919&imageSR=26919&size=360%2C258&format=tiff&pixelType=S32&interpolation=RSP_BilinearInterpolation&f=image",
+    "path": "raw/slope/032-032.tif",
+    "bounds_utm_m": [
+      249852,
+      4753404,
+      251652,
+      4754692
+    ],
+    "width": 360,
+    "height": 258,
+    "status": "PLANNED_UNEXECUTED"
+  }
+]

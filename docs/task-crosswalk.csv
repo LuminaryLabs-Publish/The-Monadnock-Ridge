@@ -1,0 +1,61 @@
+id,task,acceptance,status,evidence
+M00.01,Bootstrap Luminary and Nex,"Framework, tracker and applicable Kits resolved",PARTIAL,Framework and tracker read; no verified local Nex Kit
+M00.02,Recover original Unity project,"DownHill scripts, scene, assets and serialized configurations inventoried",PARTIAL,Source behavior and revisions inspected previously; full Unity asset checkout and rights not recovered
+M00.03,Recover existing work,M01 dataset and foundation candidate extracted and reconciled,TESTED,Both prior archives recovered; test suite rerun
+M00.04,Qualify NexusEngine,Exact engine and provider versions pinned; runtime executes,BLOCKED,Engine import failed; provider compatibility unavailable
+M00.05,Establish project workspace,Existing target repository recovered without creating another repository,PARTIAL,"Target main SHA verified; sandbox candidate derived from prior delivery, remote unchanged"
+M01.01,Acquire elevation data,Actual DEM files opened and inspected,BLOCKED,DEM download host DNS failure
+M01.02,Acquire LiDAR scans,Classified point clouds and coverage verified,BLOCKED,LiDAR bytes not acquired
+M01.03,Acquire trail GIS,Named trail geometry extracted,BLOCKED,GIS trail query unavailable
+M01.04,Acquire environmental imagery,"Orthophotos, canopy and environmental datasets inspected",BLOCKED,Imagery/canopy bytes not acquired
+M01.05,Qualify geographical sources,"CRS, coverage, licenses, accuracy and provenance recorded",PARTIAL,Source metadata and CRS retained; actual coverage and rights unqualified
+M02.01,Normalize elevation sources,Consistent horizontal and vertical reference,PARTIAL,DEM conversion code and isolated fixture passed; actual DEM absent
+M02.02,Reconstruct terrain,Survey-derived mountain geometry,BLOCKED,No measured geometry
+M02.03,Generate terrain partitions,"Existing 1,443-cell grid populated where coverage permits",PARTIAL,1443-cell grid preserved; binary export implemented and fixture tested
+M02.04,Generate terrain LODs,Seamless visual transitions,NOT_STARTED,No measured LOD assets
+M02.05,Generate physical terrain,Collision and surface samples aligned,PARTIAL,Triangle sampling tested; collision provider not qualified
+M02.06,Validate reconstruction,"Elevation, scale and continuity match sources",BLOCKED,Real terrain validation impossible
+M03.01,Reconcile trail inventory,Official maps and GIS records matched,PARTIAL,Prior map inventory retained; GIS reconciliation missing
+M03.02,Generate 3D centerlines,Trail elevations sampled from terrain,PARTIAL,DEM elevation sampling tested only on fixture
+M03.03,Connect trail junctions,Navigable route topology validated,NOT_STARTED,No verified junction network
+M03.04,Define race routes,"Start, finish and route continuity established",PARTIAL,Finite route schema and chainage tested on fixture
+M03.05,Qualify trail network,"Profiles, distances and deviations documented",BLOCKED,No real topology proof
+M04.01,Implement application entry,One HTML entry loads the game,IMPLEMENTED_UNTESTED,"One HTML, fail-closed startup; browser navigation blocked"
+M04.02,Implement Nexus scene composition,Actual scene contracts and transitions validated,IMPLEMENTED_UNTESTED,"Public scene kit adapter, provisional product scene documents; no canonical exports or runtime proof"
+M04.03,Integrate world streaming,Real terrain assets load and unload correctly,PARTIAL,Cell decode/streaming unit tests pass; GPU terrain streaming untested
+M04.04,Qualify physics provider,Terrain contact and collision demonstrated,BLOCKED,Actual provider not installed
+M04.05,Implement bicycle dynamics,"Gravity, momentum, steering and braking work",FIXTURE_TESTED,"Gravity, steering, brakes, impacts tested in scoped product model"
+M04.06,Implement wheel and suspension systems,"Contact, compression and traction respond correctly",PARTIAL,Two-wheel sample and simplified spring/contact; not physically qualified
+M04.07,Implement rider and camera,Stable first-person riding perspective,IMPLEMENTED_UNTESTED,First-person Three adapter; no actual pixels
+M04.08,Qualify first playable descent,"Complete ride, crash and restart demonstrated",BLOCKED,No real route playthrough
+M05.01,Produce rock and ground assets,"Granite, schist and trail surfaces represented",PARTIAL,Terrain color prototype only; no qualified art assets
+M05.02,Produce vegetation library,"Trees, shrubs, roots and ground cover",NOT_STARTED,Vegetation asset library missing
+M05.03,Populate mountain regions,Data-driven vegetation distribution,BLOCKED,Actual canopy data unavailable
+M05.04,Produce landmarks,"Trail markers, signs and recognizable features",NOT_STARTED,Geographic landmarks not built
+M05.05,Implement atmospheric systems,"Lighting, weather, fog and wind",PARTIAL,Basic sun/fog source only
+M05.06,Review environmental quality,Ground-level rendering and traversal evidence,BLOCKED,No rendered gameplay evidence
+M06.01,Produce modular bicycle assets,Replaceable physical components,PARTIAL,Primitive bike model draft; no modular licensed component assets
+M06.02,Implement equipment definitions,Stable IDs and compatible attachment points,FIXTURE_TESTED,Five equipment definitions with stable IDs
+M06.03,Implement upgrade effects,Physical appearance and handling change,PARTIAL,Parameter changes tested; visual swaps missing
+M06.04,Build workshop scene,Interactive repair stand and equipment storage,IMPLEMENTED_UNTESTED,"Prototype spatial workshop boards, click interactions; physical locomotion and assets incomplete"
+M06.05,Implement persistent progression,Purchases survive crashes and reloads,FIXTURE_TESTED,"Persistence, duplicate reward and equipment handling tests pass"
+M06.06,Qualify customization,Multiple equipment combinations tested,BLOCKED,No actual visual/physics combination playthrough
+M07.01,Implement physical route selection,World-space trail map is interactive,IMPLEMENTED_UNTESTED,World-space route map uses qualified route vertices only
+M07.02,Implement staging and mounting,Player enters and begins a run naturally,PARTIAL,Staging scene draft; actual mount behavior unqualified
+M07.03,Implement race rules,"Finite routes, timing and performance resolution",FIXTURE_TESTED,Finite completion and score resolution tested
+M07.04,Implement crash and recovery,Safe return with retained upgrades,FIXTURE_TESTED,Crash/retry state tests; full host transition untested
+M07.05,Complete presentation,Gameplay information conveyed diegetically,PARTIAL,In-world speed instrument and boards draft; audio and full experience missing
+M08.01,Implement input abstraction,"Keyboard, gamepad and supported XR inputs",IMPLEMENTED_UNTESTED,Keyboard/gamepad input adapter; XR bindings missing
+M08.02,Implement XR riding,"Handlebars, head tracking and stereo presentation",NOT_STARTED,No XR riding/session qualification
+M08.03,Refine comfort,Camera behavior and comfort options tested,NOT_STARTED,No comfort acceptance
+M08.04,Optimize world streaming,"Memory, assets and load timing measured",PARTIAL,Bounded streaming code; no measured device budget
+M08.05,Optimize rendering,Target-device frame timing and quality verified,BLOCKED,No target device or actual frame evidence
+M09.01,Validate engine composition,"Dependencies, providers and runtime receipts verified",BLOCKED,NexusEngine import fails
+M09.02,Test complete player loop,"Start, ride, crash, upgrade and retry",PARTIAL,Logic fixture passes; browser loop blocked
+M09.03,Validate complete world,"Trail connectivity, collision and streaming",BLOCKED,No measured terrain/trails
+M09.04,Perform visual review passes,Actual gameplay renders and recordings reviewed,BLOCKED,Browser policy blocks navigation
+M09.05,Qualify release candidate,"Regression, persistence and packaging tests pass",BLOCKED,Release gate correctly fails
+M10.01,Build static game package,NexusEngine `web-static` output runs independently,BLOCKED,"No lockfile, exact approved plan or engine CLI build"
+M10.02,Prepare repository,"Source, scenes, assets, tests and build configuration committed with approval",WITHHELD,Push authorized after qualification; acceptance not satisfied
+M10.03,Configure Pages deployment,Single authorized `deploy.yml` workflow,DRAFT_STATIC_CHECKED,deploy.yml prepared locally; no GitHub workflow run
+M10.04,Verify live game,Public URL serves the qualified playable build,NOT_STARTED,No live deployment

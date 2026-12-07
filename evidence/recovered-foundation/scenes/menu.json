@@ -1,0 +1,7 @@
+{
+  "schema": "monadnock.foundation-scene/1",
+  "id": "menu",
+  "title": "Start",
+  "description": "Inspect the planned mountain and runtime readiness.",
+  "runtimeEligible": false
+}

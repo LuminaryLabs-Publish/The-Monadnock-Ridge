@@ -1,0 +1,62 @@
+
+> monadnock-ridge-foundation@0.0.1 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: manifest and five distinct scene files
+ok 1 - manifest and five distinct scene files
+  ---
+  duration_ms: 1.182353
+  type: 'test'
+  ...
+# Subtest: actual planned grid count and bounded neighborhoods
+ok 2 - actual planned grid count and bounded neighborhoods
+  ---
+  duration_ms: 0.407999
+  type: 'test'
+  ...
+# Subtest: neighborhood delta on crossing a cell
+ok 3 - neighborhood delta on crossing a cell
+  ---
+  duration_ms: 1.935516
+  type: 'test'
+  ...
+# Subtest: scene transition and invalid scene rejected
+ok 4 - scene transition and invalid scene rejected
+  ---
+  duration_ms: 0.540526
+  type: 'test'
+  ...
+# Subtest: late scene response cannot override newest request
+ok 5 - late scene response cannot override newest request
+  ---
+  duration_ms: 0.258075
+  type: 'test'
+  ...
+# Subtest: persistent upgrade survives run reset and reload
+ok 6 - persistent upgrade survives run reset and reload
+  ---
+  duration_ms: 0.330012
+  type: 'test'
+  ...
+# Subtest: malformed saves rejected without overwriting
+ok 7 - malformed saves rejected without overwriting
+  ---
+  duration_ms: 0.13459
+  type: 'test'
+  ...
+# Subtest: actual race launch blocked if either dependency missing
+ok 8 - actual race launch blocked if either dependency missing
+  ---
+  duration_ms: 0.160639
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 71.163419

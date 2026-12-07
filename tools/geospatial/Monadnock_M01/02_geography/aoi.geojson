@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "proposed-monadnock-aoi",
+        "status": "planning boundary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.045,
+              42.82
+            ],
+            [
+              -72.045,
+              42.9
+            ],
+            [
+              -72.16,
+              42.9
+            ],
+            [
+              -72.16,
+              42.82
+            ],
+            [
+              -72.045,
+              42.82
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

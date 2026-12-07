@@ -1,0 +1,29 @@
+{
+  "schema": "monadnock.world-import-plan/1",
+  "status": "BLOCKED_MISSING_SURVEY_PAYLOADS",
+  "engine_inspected_commit": "e964a4dc6921053acd465468f47fdce00b6110de",
+  "scene_id": "monadnock",
+  "source_grid": "../02_geography/cell-index.json",
+  "coordinate_frame": "../02_geography/georeference.json",
+  "required_domains": [
+    "n:runtime",
+    "n:composition",
+    "n:world",
+    "n:world:scene",
+    "n:world:terrain",
+    "n:world:navigation:route-field",
+    "n:spatial",
+    "n:asset",
+    "n:object",
+    "n:physics",
+    "n:render"
+  ],
+  "provider_gaps": [
+    "DEM raster terrain sampling adapter",
+    "terrain collision provider qualification",
+    "cell streaming with seam validation",
+    "scene loader and browser runtime integration"
+  ],
+  "runtime_eligible": false,
+  "note": "Not a canonical Nexus scene or engine export. Actual scene authoring awaits source data and runtime qualification."
+}
