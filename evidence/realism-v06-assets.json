@@ -1,0 +1,249 @@
+{
+  "base": "e322495e653197465dd031662a6bb523fcb74328",
+  "blender": "5.3.0 02f0899d78e3",
+  "mesh_inventory": {
+    "spruce": [
+      {
+        "vertices": 6618,
+        "triangles": 5560
+      },
+      {
+        "vertices": 1922,
+        "triangles": 1524
+      },
+      {
+        "vertices": 523,
+        "triangles": 430
+      }
+    ],
+    "wind-spruce": [
+      {
+        "vertices": 6618,
+        "triangles": 5560
+      },
+      {
+        "vertices": 1922,
+        "triangles": 1524
+      },
+      {
+        "vertices": 523,
+        "triangles": 430
+      }
+    ],
+    "birch": [
+      {
+        "vertices": 3054,
+        "triangles": 2672
+      },
+      {
+        "vertices": 956,
+        "triangles": 864
+      },
+      {
+        "vertices": 336,
+        "triangles": 356
+      }
+    ],
+    "heath": [
+      {
+        "vertices": 1755,
+        "triangles": 1378
+      },
+      {
+        "vertices": 540,
+        "triangles": 396
+      },
+      {
+        "vertices": 246,
+        "triangles": 180
+      }
+    ],
+    "slab": [
+      {
+        "vertices": 70,
+        "triangles": 136
+      },
+      {
+        "vertices": 36,
+        "triangles": 68
+      },
+      {
+        "vertices": 18,
+        "triangles": 32
+      }
+    ]
+  },
+  "clean_imports": [
+    {
+      "asset": "spruce",
+      "lod": 0,
+      "triangles": 5560,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.8391836881637573,
+        0.9404500722885132,
+        1.0
+      ]
+    },
+    {
+      "asset": "spruce",
+      "lod": 1,
+      "triangles": 1524,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.9534557461738586,
+        0.9263570308685303,
+        1.0
+      ]
+    },
+    {
+      "asset": "spruce",
+      "lod": 2,
+      "triangles": 430,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.8527138233184814,
+        0.7819527387619019,
+        1.0
+      ]
+    },
+    {
+      "asset": "wind-spruce",
+      "lod": 0,
+      "triangles": 5560,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.9472639560699463,
+        1.0343067646026611,
+        1.0
+      ]
+    },
+    {
+      "asset": "wind-spruce",
+      "lod": 1,
+      "triangles": 1524,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.8370447158813477,
+        1.0344427824020386,
+        1.0
+      ]
+    },
+    {
+      "asset": "wind-spruce",
+      "lod": 2,
+      "triangles": 430,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.8706304430961609,
+        0.726548433303833,
+        1.0
+      ]
+    },
+    {
+      "asset": "birch",
+      "lod": 0,
+      "triangles": 2672,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.6536891460418701,
+        0.5419677495956421,
+        1.0
+      ]
+    },
+    {
+      "asset": "birch",
+      "lod": 1,
+      "triangles": 864,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.5929320454597473,
+        0.5544782876968384,
+        1.0
+      ]
+    },
+    {
+      "asset": "birch",
+      "lod": 2,
+      "triangles": 356,
+      "colorAttributes": 2,
+      "dimensions": [
+        0.5601752996444702,
+        0.505031943321228,
+        1.0
+      ]
+    },
+    {
+      "asset": "heath",
+      "lod": 0,
+      "triangles": 1378,
+      "colorAttributes": 2,
+      "dimensions": [
+        1.348575472831726,
+        1.620658278465271,
+        0.6694678664207458
+      ]
+    },
+    {
+      "asset": "heath",
+      "lod": 1,
+      "triangles": 396,
+      "colorAttributes": 2,
+      "dimensions": [
+        1.5449700355529785,
+        1.5772308111190796,
+        0.6234957575798035
+      ]
+    },
+    {
+      "asset": "heath",
+      "lod": 2,
+      "triangles": 180,
+      "colorAttributes": 2,
+      "dimensions": [
+        1.338752031326294,
+        1.6130146980285645,
+        0.6475903987884521
+      ]
+    },
+    {
+      "asset": "slab",
+      "lod": 0,
+      "triangles": 136,
+      "colorAttributes": 1,
+      "dimensions": [
+        1.9012863636016846,
+        1.3925909996032715,
+        0.7164521813392639
+      ]
+    },
+    {
+      "asset": "slab",
+      "lod": 1,
+      "triangles": 68,
+      "colorAttributes": 1,
+      "dimensions": [
+        1.9943137168884277,
+        1.3507137298583984,
+        0.6833233833312988
+      ]
+    },
+    {
+      "asset": "slab",
+      "lod": 2,
+      "triangles": 32,
+      "colorAttributes": 1,
+      "dimensions": [
+        1.9526249170303345,
+        1.3511347770690918,
+        0.7279204726219177
+      ]
+    }
+  ],
+  "sampled_max_vegetation_triangles": 423122,
+  "test_count": 64,
+  "browser": "blocked by managed policy",
+  "native_art_previews": "rendered and inspected; not gameplay",
+  "direct_render": "fixture passed; target version mismatch",
+  "measured_geodata": "not recovered"
+}
