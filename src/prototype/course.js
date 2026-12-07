@@ -2,6 +2,7 @@
 import {startRace,advanceRace} from '../race/session.js';
 import {stepBike} from '../bicycle/dynamics.js';
 import {createBikeProvider} from '../bicycle/provider.js';
+import {createCannonBikeProvider} from '../bicycle/cannon-bike.js';
 import {terrainDetail,surfaceAt,placements} from './environment.js';
 import {summitRelief,exposure} from './summit.js';
 export const COURSE_LENGTH=300, WORLD_WIDTH=76;
@@ -53,7 +54,7 @@ export function resolvePracticeMotion(old,b,intent,dt,colliders=COURSE_COLLIDERS
   // Keep the wheels at least one metre inside the mesh; never create invisible terrain.
   const x=clamp(old.x,-limitX,limitX),z=clamp(old.z,loZ,hiZ);
   const heading=old.heading+clamp((Number(intent.steer)||0)+(Number(intent.weight)||0)*.12,-1,1)*1.1*dt;
-  return {bike:{...old,x,z,y:elevation(x,z)+.68,heading,speed:0,verticalSpeed:0,steer:0,lean:0,yawRate:0,blocked:null,recovery:'terrain-edge',grounded:true},contact:hit};
+  return {bike:{...old,x,z,y:elevation(x,z)+.68,heading,speed:0,verticalSpeed:0,steer:0,lean:0,yawRate:0,rollRate:0,pitchRate:0,rotation:null,blocked:null,recovery:'terrain-edge',grounded:true},contact:hit};
  }
  // Low-energy hit: slide or stop against the actual obstacle, not the entire race.
  const h=hit.obstacle,[nx,,nz]=hit.normal,r=h.radius+.24;
@@ -63,9 +64,9 @@ export function resolvePracticeMotion(old,b,intent,dt,colliders=COURSE_COLLIDERS
  const tangentSpeed=Math.hypot(tangentX,tangentZ);
  // Keep the heading steerable at a stop; deflect moving glances gradually.
  const turn=tangentSpeed>.5?clamp(wrap(Math.atan2(tangentX,-tangentZ)-b.heading),-.18,.18):0;
- return {bike:{...b,x,z,y:elevation(x,z)+.68,heading:b.heading+turn,speed:tangentSpeed*.58,verticalSpeed:0,blocked:null,crash:null,slip:Math.max(b.slip??0,.55),recovery:'contact',distance:old.distance+Math.hypot(b.x-old.x,b.z-old.z)},contact:hit};
+ return {bike:{...b,x,z,y:elevation(x,z)+.68,heading:b.heading+turn,rotation:null,speed:tangentSpeed*.58,verticalSpeed:0,blocked:null,crash:null,slip:Math.max(b.slip??0,.55),recovery:'contact',distance:old.distance+Math.hypot(b.x-old.x,b.z-old.z)},contact:hit};
 }
-export function createPracticeProvider(){return createBikeProvider({surface:sample,resolve:resolvePracticeMotion});}
+export function createPracticeProvider({backend='cannon'}={}){return backend==='cannon'?createCannonBikeProvider({surface:sample,resolve:resolvePracticeMotion}):createBikeProvider({surface:sample,resolve:resolvePracticeMotion});}
 export function advancePracticeBike(old,intent,params,dt=1/60,colliders=COURSE_COLLIDERS){
  const raw=stepBike(old,intent,sample,params,dt);
  return resolvePracticeMotion(old,raw,intent,dt,colliders);

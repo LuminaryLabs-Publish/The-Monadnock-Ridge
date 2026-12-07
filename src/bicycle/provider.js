@@ -5,7 +5,7 @@ const vector=(x,y,z)=>({x,y,z});
 export function bikeBodyResult(b){
  const a=-b.heading*.5,p=(b.pitch??0)*.5,r=-(b.lean??0)*.5;
  const sy=Math.sin(a),cy=Math.cos(a),sp=Math.sin(p),cp=Math.cos(p),sr=Math.sin(r),cr=Math.cos(r);
- return {bodyId:BIKE_BODY,position:vector(b.x,b.y??0,b.z),rotation:{x:sp*cy*cr+cp*sy*sr,y:cp*sy*cr-sp*cy*sr,z:cp*cy*sr-sp*sy*cr,w:cp*cy*cr+sp*sy*sr},linearVelocity:vector(Math.sin(b.heading)*b.speed,b.verticalSpeed,-Math.cos(b.heading)*b.speed),angularVelocity:vector(0,-(b.yawRate??0),0),grounded:b.grounded===true,tags:[b.crash??b.recovery??'ride']};
+ return {bodyId:BIKE_BODY,position:vector(b.x,b.y??0,b.z),rotation:b.rotation??{x:sp*cy*cr+cp*sy*sr,y:cp*sy*cr-sp*cy*sr,z:cp*cy*sr-sp*sy*cr,w:cp*cy*cr+sp*sy*sr},linearVelocity:vector(Math.sin(b.heading)*b.speed,b.verticalSpeed,-Math.cos(b.heading)*b.speed),angularVelocity:vector(b.pitchRate??0,-(b.yawRate??0),-(b.rollRate??0)),grounded:b.grounded===true,tags:[b.crash??b.recovery??'ride']};
 }
 export function createBikeProvider({surface,collision,resolve,advance=stepBike,id='monadnock-assisted-surface'}){
  if(typeof surface!=='function')throw Error('Bike provider requires a terrain sampler');
