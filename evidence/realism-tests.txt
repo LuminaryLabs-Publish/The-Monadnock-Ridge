@@ -1,0 +1,200 @@
+
+> the-monadnock-ridge@0.0.1 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: manifest and distinct scene files
+ok 1 - manifest and distinct scene files
+  ---
+  duration_ms: 0.938229
+  type: 'test'
+  ...
+# Subtest: actual planned grid count and bounded neighborhoods
+ok 2 - actual planned grid count and bounded neighborhoods
+  ---
+  duration_ms: 0.394603
+  type: 'test'
+  ...
+# Subtest: neighborhood delta on crossing a cell
+ok 3 - neighborhood delta on crossing a cell
+  ---
+  duration_ms: 0.984629
+  type: 'test'
+  ...
+# Subtest: scene transition and invalid scene rejected
+ok 4 - scene transition and invalid scene rejected
+  ---
+  duration_ms: 0.529565
+  type: 'test'
+  ...
+# Subtest: late scene response cannot override newest request
+ok 5 - late scene response cannot override newest request
+  ---
+  duration_ms: 0.242294
+  type: 'test'
+  ...
+# Subtest: persistent upgrade survives run reset and reload
+ok 6 - persistent upgrade survives run reset and reload
+  ---
+  duration_ms: 0.230086
+  type: 'test'
+  ...
+# Subtest: malformed saves rejected without overwriting
+ok 7 - malformed saves rejected without overwriting
+  ---
+  duration_ms: 0.131988
+  type: 'test'
+  ...
+# Subtest: actual race launch blocked if either dependency missing
+ok 8 - actual race launch blocked if either dependency missing
+  ---
+  duration_ms: 0.161943
+  type: 'test'
+  ...
+# Subtest: triangle interpolation follows exact mesh diagonal
+ok 9 - triangle interpolation follows exact mesh diagonal
+  ---
+  duration_ms: 1.447274
+  type: 'test'
+  ...
+# Subtest: little-endian elevation payload rejects wrong length and NaN
+ok 10 - little-endian elevation payload rejects wrong length and NaN
+  ---
+  duration_ms: 0.318468
+  type: 'test'
+  ...
+# Subtest: streamer releases old cells only after new cells loaded
+ok 11 - streamer releases old cells only after new cells loaded
+  ---
+  duration_ms: 0.784448
+  type: 'test'
+  ...
+# Subtest: failed cell load retains active terrain
+ok 12 - failed cell load retains active terrain
+  ---
+  duration_ms: 0.264878
+  type: 'test'
+  ...
+# Subtest: route chainage and lateral distance
+ok 13 - route chainage and lateral distance
+  ---
+  duration_ms: 0.293691
+  type: 'test'
+  ...
+# Subtest: gravity causes downhill acceleration
+ok 14 - gravity causes downhill acceleration
+  ---
+  duration_ms: 1.839213
+  type: 'test'
+  ...
+# Subtest: intentional braking does not trigger game over
+ok 15 - intentional braking does not trigger game over
+  ---
+  duration_ms: 1.899424
+  type: 'test'
+  ...
+# Subtest: steering changes heading and replay is deterministic
+ok 16 - steering changes heading and replay is deterministic
+  ---
+  duration_ms: 1.802719
+  type: 'test'
+  ...
+# Subtest: missing terrain freezes rather than fabricating contact
+ok 17 - missing terrain freezes rather than fabricating contact
+  ---
+  duration_ms: 0.364187
+  type: 'test'
+  ...
+# Subtest: rock step at speed triggers crash
+ok 18 - rock step at speed triggers crash
+  ---
+  duration_ms: 0.446801
+  type: 'test'
+  ...
+# Subtest: equipment purchase changes physical parameter and cannot double-charge
+ok 19 - equipment purchase changes physical parameter and cannot double-charge
+  ---
+  duration_ms: 0.47871
+  type: 'test'
+  ...
+# Subtest: finite course finishes and awards once
+ok 20 - finite course finishes and awards once
+  ---
+  duration_ms: 2.046424
+  type: 'test'
+  ...
+# Subtest: crash resolution preserves equipment across retry and reload
+ok 21 - crash resolution preserves equipment across retry and reload
+  ---
+  duration_ms: 0.390426
+  type: 'test'
+  ...
+# Subtest: reject unfinished or invalid reward receipt
+ok 22 - reject unfinished or invalid reward receipt
+  ---
+  duration_ms: 0.265869
+  type: 'test'
+  ...
+# Subtest: actual authored practice route completes in deterministic fixed steps
+ok 23 - actual authored practice route completes in deterministic fixed steps
+  ---
+  duration_ms: 105.563637
+  type: 'test'
+  ...
+# Subtest: steering/braking/weight produce controlled changes; no false crash at stop
+ok 24 - steering/braking/weight produce controlled changes; no false crash at stop
+  ---
+  duration_ms: 6.546634
+  type: 'test'
+  ...
+# Subtest: swept obstacle contact crashes and retry preserves equipment
+ok 25 - swept obstacle contact crashes and retry preserves equipment
+  ---
+  duration_ms: 0.584317
+  type: 'test'
+  ...
+# Subtest: independent head pose and normalized XR/desktop intentions
+ok 26 - independent head pose and normalized XR/desktop intentions
+  ---
+  duration_ms: 0.272119
+  type: 'test'
+  ...
+# Subtest: authored route is finite, downhill and within terrain coverage
+ok 27 - authored route is finite, downhill and within terrain coverage
+  ---
+  duration_ms: 0.230326
+  type: 'test'
+  ...
+# Subtest: deterministic vegetation and rock population, clear main riding corridor
+ok 28 - deterministic vegetation and rock population, clear main riding corridor
+  ---
+  duration_ms: 7.008458
+  type: 'test'
+  ...
+# Subtest: material samples have finite upward normals and bounded physical coefficients
+ok 29 - material samples have finite upward normals and bounded physical coefficients
+  ---
+  duration_ms: 1.11134
+  type: 'test'
+  ...
+# Subtest: solid decorative rocks and trees within playable shoulder cause collision
+ok 30 - solid decorative rocks and trees within playable shoulder cause collision
+  ---
+  duration_ms: 1.162045
+  type: 'test'
+  ...
+# Subtest: crank cadence advances under pedal input and holds while coasting
+ok 31 - crank cadence advances under pedal input and holds while coasting
+  ---
+  duration_ms: 4.697717
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 191.904597
