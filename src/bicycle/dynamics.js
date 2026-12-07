@@ -12,7 +12,7 @@ export function stepBike(s,input,surface,params=BASE_BIKE,dt=1/60){
  if(!front||!rear)return {...s,blocked:'terrain-unavailable'};
  const pitch=Math.atan2(front.height-rear.height,p.wheelbase),grade=-Math.sin(pitch),friction=clamp(Math.min(front.friction??.65,rear.friction??.65)*p.grip,.12,1.35);
  // A combined tire budget: braking reserves longitudinal grip, steering uses the remainder.
- const available=9.81*friction,brakeAccel=brake*Math.min(p.brake,available*.93),driveAccel=pedal*p.pedal*(1-brake);
+ const available=9.81*friction,brakeAccel=brake*Math.min(p.brake,available*.93),driveAccel=pedal*p.pedal*(1-brake)*(1+.8*Math.max(0,1-s.speed/3));
  const longitudinal=clamp(driveAccel-brakeAccel,-available*.96,available*.96);
  const speed=clamp(s.speed+(9.81*grade+longitudinal-p.rolling-p.drag*s.speed*s.speed)*dt,0,35);
  const lateralBudget=Math.sqrt(Math.max(0,available*available-longitudinal*longitudinal));
@@ -20,7 +20,9 @@ export function stepBike(s,input,surface,params=BASE_BIKE,dt=1/60){
  const steerAngle=approach(s.steer,steerTarget,p.steerRate,dt);
  const requestedYaw=speed*Math.tan(steerAngle)/p.wheelbase;
  const requestedLateral=Math.abs(speed*requestedYaw),maxYaw=lateralBudget*.92/Math.max(speed,.5);
- const yaw=clamp(requestedYaw,-maxYaw,maxYaw);
+ // Assisted trackstand: at walking speed the rider can foot-pivot to recover.
+ const pivot=steer*.85*clamp(1-speed/1.4,0,1);
+ const yaw=clamp(clamp(requestedYaw,-maxYaw,maxYaw)+pivot,-maxYaw,maxYaw);
  const slipTarget=clamp((requestedLateral-lateralBudget*.85)/Math.max(available,.1),0,1);
  const slip=approach(s.slip??0,slipTarget,3.5,dt);
  const leanTarget=clamp(Math.atan2(speed*yaw,9.81),-.78,.78),lean=approach(s.lean,leanTarget,2.5,dt);

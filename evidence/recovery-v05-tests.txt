@@ -1,0 +1,332 @@
+
+> the-monadnock-ridge@0.0.1 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: manifest and distinct scene files
+ok 1 - manifest and distinct scene files
+  ---
+  duration_ms: 2.457078
+  type: 'test'
+  ...
+# Subtest: actual planned grid count and bounded neighborhoods
+ok 2 - actual planned grid count and bounded neighborhoods
+  ---
+  duration_ms: 0.549914
+  type: 'test'
+  ...
+# Subtest: neighborhood delta on crossing a cell
+ok 3 - neighborhood delta on crossing a cell
+  ---
+  duration_ms: 8.101595
+  type: 'test'
+  ...
+# Subtest: scene transition and invalid scene rejected
+ok 4 - scene transition and invalid scene rejected
+  ---
+  duration_ms: 0.928755
+  type: 'test'
+  ...
+# Subtest: late scene response cannot override newest request
+ok 5 - late scene response cannot override newest request
+  ---
+  duration_ms: 0.329307
+  type: 'test'
+  ...
+# Subtest: persistent upgrade survives run reset and reload
+ok 6 - persistent upgrade survives run reset and reload
+  ---
+  duration_ms: 0.313705
+  type: 'test'
+  ...
+# Subtest: malformed saves rejected without overwriting
+ok 7 - malformed saves rejected without overwriting
+  ---
+  duration_ms: 0.248307
+  type: 'test'
+  ...
+# Subtest: actual race launch blocked if either dependency missing
+ok 8 - actual race launch blocked if either dependency missing
+  ---
+  duration_ms: 0.751062
+  type: 'test'
+  ...
+# Subtest: triangle interpolation follows exact mesh diagonal
+ok 9 - triangle interpolation follows exact mesh diagonal
+  ---
+  duration_ms: 1.949457
+  type: 'test'
+  ...
+# Subtest: little-endian elevation payload rejects wrong length and NaN
+ok 10 - little-endian elevation payload rejects wrong length and NaN
+  ---
+  duration_ms: 0.503916
+  type: 'test'
+  ...
+# Subtest: streamer releases old cells only after new cells loaded
+ok 11 - streamer releases old cells only after new cells loaded
+  ---
+  duration_ms: 1.540331
+  type: 'test'
+  ...
+# Subtest: failed cell load retains active terrain
+ok 12 - failed cell load retains active terrain
+  ---
+  duration_ms: 0.575933
+  type: 'test'
+  ...
+# Subtest: route chainage and lateral distance
+ok 13 - route chainage and lateral distance
+  ---
+  duration_ms: 0.552198
+  type: 'test'
+  ...
+# Subtest: gravity causes downhill acceleration
+ok 14 - gravity causes downhill acceleration
+  ---
+  duration_ms: 6.334419
+  type: 'test'
+  ...
+# Subtest: intentional braking does not trigger game over
+ok 15 - intentional braking does not trigger game over
+  ---
+  duration_ms: 5.881468
+  type: 'test'
+  ...
+# Subtest: steering changes heading and replay is deterministic
+ok 16 - steering changes heading and replay is deterministic
+  ---
+  duration_ms: 1.973622
+  type: 'test'
+  ...
+# Subtest: missing terrain freezes rather than fabricating contact
+ok 17 - missing terrain freezes rather than fabricating contact
+  ---
+  duration_ms: 0.679276
+  type: 'test'
+  ...
+# Subtest: rock step at speed triggers crash
+ok 18 - rock step at speed triggers crash
+  ---
+  duration_ms: 0.720777
+  type: 'test'
+  ...
+# Subtest: equipment purchase changes physical parameter and cannot double-charge
+ok 19 - equipment purchase changes physical parameter and cannot double-charge
+  ---
+  duration_ms: 0.751222
+  type: 'test'
+  ...
+# Subtest: finite course finishes and awards once
+ok 20 - finite course finishes and awards once
+  ---
+  duration_ms: 3.470959
+  type: 'test'
+  ...
+# Subtest: crash resolution preserves equipment across retry and reload
+ok 21 - crash resolution preserves equipment across retry and reload
+  ---
+  duration_ms: 0.536344
+  type: 'test'
+  ...
+# Subtest: reject unfinished or invalid reward receipt
+ok 22 - reject unfinished or invalid reward receipt
+  ---
+  duration_ms: 0.185144
+  type: 'test'
+  ...
+# Subtest: actual authored practice route completes in deterministic fixed steps
+ok 23 - actual authored practice route completes in deterministic fixed steps
+  ---
+  duration_ms: 166.86902
+  type: 'test'
+  ...
+# Subtest: steering/braking/weight produce controlled changes; no false crash at stop
+ok 24 - steering/braking/weight produce controlled changes; no false crash at stop
+  ---
+  duration_ms: 12.861391
+  type: 'test'
+  ...
+# Subtest: swept obstacle contact crashes and retry preserves equipment
+ok 25 - swept obstacle contact crashes and retry preserves equipment
+  ---
+  duration_ms: 0.870589
+  type: 'test'
+  ...
+# Subtest: independent head pose and normalized XR/desktop intentions
+ok 26 - independent head pose and normalized XR/desktop intentions
+  ---
+  duration_ms: 0.402626
+  type: 'test'
+  ...
+# Subtest: authored route is finite, downhill and within terrain coverage
+ok 27 - authored route is finite, downhill and within terrain coverage
+  ---
+  duration_ms: 0.311571
+  type: 'test'
+  ...
+# Subtest: deterministic vegetation and rock population, clear main riding corridor
+ok 28 - deterministic vegetation and rock population, clear main riding corridor
+  ---
+  duration_ms: 16.3863
+  type: 'test'
+  ...
+# Subtest: material samples have finite upward normals and bounded physical coefficients
+ok 29 - material samples have finite upward normals and bounded physical coefficients
+  ---
+  duration_ms: 4.072689
+  type: 'test'
+  ...
+# Subtest: solid decorative rocks and trees within playable shoulder cause collision
+ok 30 - solid decorative rocks and trees within playable shoulder cause collision
+  ---
+  duration_ms: 2.202651
+  type: 'test'
+  ...
+# Subtest: crank cadence advances under pedal input and holds while coasting
+ok 31 - crank cadence advances under pedal input and holds while coasting
+  ---
+  duration_ms: 14.640225
+  type: 'test'
+  ...
+# Subtest: crossing the previous 24 metre cutoff does not end a run
+ok 32 - crossing the previous 24 metre cutoff does not end a run
+  ---
+  duration_ms: 17.524926
+  type: 'test'
+  ...
+# Subtest: both actual lateral edges hold without crash and allow a controlled 180-degree pivot
+ok 33 - both actual lateral edges hold without crash and allow a controlled 180-degree pivot
+  ---
+  duration_ms: 51.9004
+  type: 'test'
+  ...
+# Subtest: north and south ends of finite mesh are recoverable
+ok 34 - north and south ends of finite mesh are recoverable
+  ---
+  duration_ms: 22.448566
+  type: 'test'
+  ...
+# Subtest: stationary steering changes heading without earning race progress
+ok 35 - stationary steering changes heading without earning race progress
+  ---
+  duration_ms: 3.071747
+  type: 'test'
+  ...
+# Subtest: slow direct contact can be steered out of and ridden away from
+ok 36 - slow direct contact can be steered out of and ridden away from
+  ---
+  duration_ms: 28.370904
+  type: 'test'
+  ...
+# Subtest: glancing contact at speed is not classified as fatal by total speed
+ok 37 - glancing contact at speed is not classified as fatal by total speed
+  ---
+  duration_ms: 0.294757
+  type: 'test'
+  ...
+# Subtest: all visible solid scenery includes colliders beyond the old corridor
+ok 38 - all visible solid scenery includes colliders beyond the old corridor
+  ---
+  duration_ms: 0.457017
+  type: 'test'
+  ...
+# Subtest: provider contact transition is portable, duplicate ticks idempotent, reset clean
+ok 39 - provider contact transition is portable, duplicate ticks idempotent, reset clean
+  ---
+  duration_ms: 5.382879
+  type: 'test'
+  ...
+# Subtest: full 300 metre course completes after sustained oversteering, edge hold, pivot and recovery
+ok 40 - full 300 metre course completes after sustained oversteering, edge hold, pivot and recovery
+  ---
+  duration_ms: 110.271339
+  type: 'test'
+  ...
+# Subtest: full steering across speed and grip matrix does not instantly crash
+ok 41 - full steering across speed and grip matrix does not instantly crash
+  ---
+  duration_ms: 27.613812
+  type: 'test'
+  ...
+# Subtest: steering authority decreases smoothly as speed increases
+ok 42 - steering authority decreases smoothly as speed increases
+  ---
+  duration_ms: 0.411159
+  type: 'test'
+  ...
+# Subtest: hard braking while steering reduces speed without false loss of grip
+ok 43 - hard braking while steering reduces speed without false loss of grip
+  ---
+  duration_ms: 1.700958
+  type: 'test'
+  ...
+# Subtest: opposite steering input is rate limited rather than instantaneous
+ok 44 - opposite steering input is rate limited rather than instantaneous
+  ---
+  duration_ms: 0.454854
+  type: 'test'
+  ...
+# Subtest: authored summit permits short steering corrections in both directions
+ok 45 - authored summit permits short steering corrections in both directions
+  ---
+  duration_ms: 22.18774
+  type: 'test'
+  ...
+# Subtest: full rendered shoulder remains recoverable without invisible corridor
+ok 46 - full rendered shoulder remains recoverable without invisible corridor
+  ---
+  duration_ms: 0.272063
+  type: 'test'
+  ...
+# Subtest: provider emits stable portable frames and prevents duplicate step
+ok 47 - provider emits stable portable frames and prevents duplicate step
+  ---
+  duration_ms: 2.054902
+  type: 'test'
+  ...
+# Subtest: provider contact identifies actual obstacle and propagates crash
+ok 48 - provider contact identifies actual obstacle and propagates crash
+  ---
+  duration_ms: 0.61441
+  type: 'test'
+  ...
+# Subtest: domain provider driven descent uses one simulation step and completes
+ok 49 - domain provider driven descent uses one simulation step and completes
+  ---
+  duration_ms: 119.806687
+  type: 'test'
+  ...
+# Subtest: provider honors synced collider descriptors rather than inventing contacts
+ok 50 - provider honors synced collider descriptors rather than inventing contacts
+  ---
+  duration_ms: 0.977227
+  type: 'test'
+  ...
+# Subtest: spawn at the documented summit elevation with open rocky terrain
+ok 51 - spawn at the documented summit elevation with open rocky terrain
+  ---
+  duration_ms: 2.638356
+  type: 'test'
+  ...
+# Subtest: summit shoulders fall away and never form the old raised trench
+ok 52 - summit shoulders fall away and never form the old raised trench
+  ---
+  duration_ms: 4.05267
+  type: 'test'
+  ...
+# Subtest: upper slabs transition into lower woodland with compatible physical surfaces
+ok 53 - upper slabs transition into lower woodland with compatible physical surfaces
+  ---
+  duration_ms: 0.401405
+  type: 'test'
+  ...
+1..53
+# tests 53
+# suites 0
+# pass 53
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 543.001228
