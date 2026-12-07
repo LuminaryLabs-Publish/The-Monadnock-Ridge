@@ -16,3 +16,7 @@ Node 22.16.0: `npm test` (no installed dependencies needed for the logic suite).
 ## Main branch handoff
 
 This development candidate was authorized for source publication. The release gate remains active: this is not yet a playable release. Historical evidence/checksums describe the original review archive, not this public subset. Two map-derived reference files remain in the private delivery archive pending redistribution clearance. The workflow is expected to fail closed until genuine qualification evidence and approved build prerequisites are supplied.
+
+## V0.1 first-person practice prototype
+
+The browser entry now launches a clearly labeled, authored finite practice course using NexusEngine scene lifecycle. See [prototype controls and validation](docs/prototype-v01.md). The measured-world path remains unavailable until real terrain and trails are qualified. This is not a geographical or VR release.

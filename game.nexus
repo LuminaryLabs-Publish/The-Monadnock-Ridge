@@ -6,9 +6,10 @@
   "scenes": [
     "scenes/workshop.json",
     "scenes/staging-area.json",
-    "scenes/monadnock.json"
+    "scenes/monadnock.json",
+    "scenes/practice-descent.json"
   ],
-  "startScene": "scenes/workshop.json",
+  "startScene": "scenes/practice-descent.json",
   "assets": [
     "assets/world/cell-index.json",
     "assets/world/georeference.json"
@@ -20,10 +21,13 @@
     "brake",
     "interact",
     "pause",
-    "restart"
+    "restart",
+    "look",
+    "weight-left",
+    "weight-right"
   ],
   "saveNamespace": "monadnock-ridge-v2",
   "requiredCapabilities": [
-    "configured-scene"
+    "scene-lifecycle"
   ]
 }
